@@ -292,6 +292,53 @@ payload:
   - DOMAIN-SUFFIX,yingshi.dog
   - DOMAIN-SUFFIX,code-relay.com
   - DOMAIN-SUFFIX,ahlt10010.com
+  - DOMAIN-SUFFIX,doc110.com
+  - DOMAIN-SUFFIX,hzhuanen.top
+  - DOMAIN-SUFFIX,jqcha.com
+  - DOMAIN-SUFFIX,sczhgx.com
+  - DOMAIN-SUFFIX,09517260.com
+  - DOMAIN-SUFFIX,b675211.com
+  - DOMAIN-SUFFIX,fzhygame.com
+  - DOMAIN-SUFFIX,safecaptcha.com
+  - DOMAIN-SUFFIX,feiniaobt.com
+  - DOMAIN-SUFFIX,gny.net
+  - DOMAIN-SUFFIX,cilikongjian.com
+  - DOMAIN-SUFFIX,xinxinlan.ink
+  - DOMAIN-SUFFIX,huajian.ink
+  - DOMAIN-SUFFIX,kaiqi.xin
+  - DOMAIN-SUFFIX,vsoul.top
+  - DOMAIN-SUFFIX,yeguo-duanju.online
+  - DOMAIN-SUFFIX,teoyouth.com
+  - DOMAIN-SUFFIX,8dks.com
+  - DOMAIN-SUFFIX,gxau.net
+  - DOMAIN-SUFFIX,tjfuxinjia.com
+  - DOMAIN-SUFFIX,zhijiwenhua.xyz
+  - DOMAIN-SUFFIX,gtl-test.com
+  - DOMAIN-SUFFIX,fitkingshop.com
+  - DOMAIN-SUFFIX,yjshai.com
+  - DOMAIN-SUFFIX,26531313.com
+  - DOMAIN-SUFFIX,chengguo4.com
+  - DOMAIN-SUFFIX,41563901.com
+  - DOMAIN-SUFFIX,14590562.com
+  - DOMAIN-SUFFIX,60601826.com
+  - DOMAIN-SUFFIX,mssxapp.com
+  - DOMAIN-SUFFIX,gulufenfa.com
+  - DOMAIN-SUFFIX,iadlioo.com
+  - DOMAIN-SUFFIX,dccztux.com
+  - DOMAIN-SUFFIX,upoem1.com
+  - DOMAIN-SUFFIX,yh29798.com
+  - DOMAIN-SUFFIX,proqianwen.com
+  - DOMAIN-SUFFIX,zxgjw.com
+  - DOMAIN-SUFFIX,azurpromilia.com
+  - DOMAIN-SUFFIX,ysdps.com
+  - DOMAIN-SUFFIX,ychpt.com
+  - DOMAIN-SUFFIX,kuntapp.com
+  - DOMAIN-SUFFIX,quwan.co
+  - DOMAIN-SUFFIX,windinput.com
+  - DOMAIN-SUFFIX,nmjsjs.com
+  - DOMAIN-SUFFIX,aibox.eu.org
+  - DOMAIN-SUFFIX,jiaohukejian.com
+  - DOMAIN-SUFFIX,fexsqz.com
   - DOMAIN-SUFFIX,gslock.com
   - DOMAIN-SUFFIX,jiangyuxj.com
   - DOMAIN-SUFFIX,lujiangct.top
@@ -804,7 +851,6 @@ payload:
   - DOMAIN-SUFFIX,mfdqsc.com
   - DOMAIN-SUFFIX,founderyt.com
   - DOMAIN-SUFFIX,myfenghua.com
-  - DOMAIN-SUFFIX,mypikpak.net
   - DOMAIN-SUFFIX,calmate.cc
   - DOMAIN-SUFFIX,800686.xyz
   - DOMAIN-SUFFIX,wty-yy.top
