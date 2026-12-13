@@ -573,6 +573,65 @@ payload:
   - DOMAIN-SUFFIX,yingshi.dog
   - DOMAIN-SUFFIX,code-relay.com
   - DOMAIN-SUFFIX,ahlt10010.com
+  - DOMAIN-SUFFIX,jahwaec.com
+  - DOMAIN-SUFFIX,oiapi.net
+  - DOMAIN-SUFFIX,apicx.asia
+  - DOMAIN-SUFFIX,xbiquwk.com
+  - DOMAIN-SUFFIX,xuanhuange.info
+  - DOMAIN-SUFFIX,shukuge.info
+  - DOMAIN-SUFFIX,duswx.com
+  - DOMAIN-SUFFIX,limaogushi.com
+  - DOMAIN-SUFFIX,23hh.la
+  - DOMAIN-SUFFIX,dmwxc.cc
+  - DOMAIN-SUFFIX,huaya.cc
+  - DOMAIN-SUFFIX,shenshuzw.info
+  - DOMAIN-SUFFIX,shenshuzw.net
+  - DOMAIN-SUFFIX,letnovel3.com
+  - DOMAIN-SUFFIX,shu009.com
+  - DOMAIN-SUFFIX,xddxs.info
+  - DOMAIN-SUFFIX,kukecun.com
+  - DOMAIN-SUFFIX,sososhu.com
+  - DOMAIN-SUFFIX,477zw3.com
+  - DOMAIN-SUFFIX,aixiashu.la
+  - DOMAIN-SUFFIX,qbmfxs.com
+  - DOMAIN-SUFFIX,ltxs.la
+  - DOMAIN-SUFFIX,pinshuke1.com
+  - DOMAIN-SUFFIX,x23wxw6.com
+  - DOMAIN-SUFFIX,chuangke.tv
+  - DOMAIN-SUFFIX,sjshuku.com
+  - DOMAIN-SUFFIX,wenxue88.com
+  - DOMAIN-SUFFIX,shubang.net
+  - DOMAIN-SUFFIX,jijia-co.com
+  - DOMAIN-SUFFIX,jmlldsc.com
+  - DOMAIN-SUFFIX,heiliao.com
+  - DOMAIN-SUFFIX,73401839.com
+  - DOMAIN-SUFFIX,ycpw1chbvb.com
+  - DOMAIN-SUFFIX,jinshida2025.com
+  - DOMAIN-SUFFIX,yilihui.com
+  - DOMAIN-SUFFIX,qqzeng.com
+  - DOMAIN-SUFFIX,fosunxcz.com
+  - DOMAIN-SUFFIX,svenson.vip
+  - DOMAIN-SUFFIX,gou.fan
+  - DOMAIN-SUFFIX,xinjngtech.com
+  - DOMAIN-SUFFIX,92431820.com
+  - DOMAIN-SUFFIX,80597668.com
+  - DOMAIN-SUFFIX,kanturj.com
+  - DOMAIN-SUFFIX,zhongtmz.com
+  - DOMAIN-SUFFIX,thw8p8.com
+  - DOMAIN-SUFFIX,9kr8mza.top
+  - DOMAIN-SUFFIX,shumengsomate.com
+  - DOMAIN-SUFFIX,tadelove.com
+  - DOMAIN-SUFFIX,eetfo.com
+  - DOMAIN-SUFFIX,cbge.top
+  - DOMAIN-SUFFIX,imhu.ink
+  - DOMAIN-SUFFIX,pistag.com
+  - DOMAIN-SUFFIX,webchecks.site
+  - DOMAIN-SUFFIX,abctimecdn.com
+  - DOMAIN-SUFFIX,yeguo.app
+  - DOMAIN-SUFFIX,xkdaili.com
+  - DOMAIN-SUFFIX,adyunyi.com
+  - DOMAIN-SUFFIX,jufenba.com
+  - DOMAIN-SUFFIX,szyfyy.com
   - DOMAIN-SUFFIX,mynocode.host
   - DOMAIN-SUFFIX,cmrh.com
   - DOMAIN-SUFFIX,yinuofuli.com
