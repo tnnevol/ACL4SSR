@@ -573,6 +573,31 @@ payload:
   - DOMAIN-SUFFIX,yingshi.dog
   - DOMAIN-SUFFIX,code-relay.com
   - DOMAIN-SUFFIX,ahlt10010.com
+  - DOMAIN-SUFFIX,phd3wfh.com
+  - DOMAIN-SUFFIX,klw1.com
+  - DOMAIN-SUFFIX,santiyu.com
+  - DOMAIN-SUFFIX,polymas.com
+  - DOMAIN-SUFFIX,fileshider.com
+  - DOMAIN-SUFFIX,smartpanle.com
+  - DOMAIN-SUFFIX,panel-tag.com
+  - DOMAIN-SUFFIX,ckbf88.com
+  - DOMAIN-SUFFIX,codetree.top
+  - DOMAIN-SUFFIX,cloudservice.games
+  - DOMAIN-SUFFIX,leux.cc
+  - DOMAIN-SUFFIX,tuihaowu.com
+  - DOMAIN-SUFFIX,tdp.fan
+  - DOMAIN-SUFFIX,chujingservice.com
+  - DOMAIN-SUFFIX,360caigoubang.com
+  - DOMAIN-SUFFIX,faramita.cloud
+  - DOMAIN-SUFFIX,hqbsh.com
+  - DOMAIN-SUFFIX,ikuns.top
+  - DOMAIN-SUFFIX,hx0.store
+  - DOMAIN-SUFFIX,hellotalk.com
+  - DOMAIN-SUFFIX,wanxinggames.com
+  - DOMAIN-SUFFIX,yifanera.com
+  - DOMAIN-SUFFIX,ahao.sale
+  - DOMAIN-SUFFIX,18927710.com
+  - DOMAIN-SUFFIX,17227877.com
   - DOMAIN-SUFFIX,jahwaec.com
   - DOMAIN-SUFFIX,oiapi.net
   - DOMAIN-SUFFIX,apicx.asia
